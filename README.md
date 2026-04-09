@@ -1,4 +1,3 @@
-**Privacy Policy**
 
 Effective date: 09/04/2026
 
